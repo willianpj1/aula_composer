@@ -5,8 +5,7 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Cadastro Fornecedores</title>
-  <link href="/css/bootstrap.css" rel="stylesheet">
-  <link href="/css/cdn.css" rel="stylesheet">
+  <?php include_once '/usr/share/nginx/app/view/css.php' ?>
 </head>
 
 <body>
@@ -142,10 +141,7 @@
       </div>
     </div>
   </form>
-  <script src="/js/bootstrap.js"></script>
-  <script src="https://cdnjs.cloudflare.com/ajax/libs/jquery/3.7.1/jquery.min.js"></script>
-  <script src="/js/cdn.js"></script>
-  <script src="/js/cadastrofornecedor.js"></script>
+  <?php include_once '/usr/share/nginx/app/view/script.php' ?>
 
 </body>
 

@@ -5,8 +5,7 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Lista cliente</title>
-  <link href="/css/bootstrap.css" rel="stylesheet">
-  <link href="/css/cdn.css" rel="stylesheet">
+<?php include_once '/usr/share/nginx/app/view/css.php' ?>
 </head>
 
 <body>
@@ -18,7 +17,7 @@
         <div class="modal-content">
           <div class="modal-header">
             <h1 class="modal-title fs-5" id="cadastroClienteLabel">
-              Cadastro Cliente
+              Cadastro Usuario
             </h1>
             <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
           </div>
@@ -65,7 +64,7 @@
         </div>
         <div class="col-12">
           <h1><i class="fa-regular fa-user"></i>
-            Clientes Cadastrados
+            Usuarios Cadastrados
           </h1>
           <div class="col-6 mt-3">
             <div class="form-floating mb-3">
@@ -102,9 +101,7 @@
       </div>
     </div>
   </form>
-  <script src="/js/bootstrap.js"></script>
-  <script src="/js/cdn.js"></script>
-  <script src="/js/listacliente.js"></script>
+ <?php include_once '/usr/share/nginx/app/view/script.php' ?>
 </body>
 
 </html>

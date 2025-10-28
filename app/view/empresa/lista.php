@@ -5,8 +5,7 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Lista cliente</title>
-  <link href="/css/bootstrap.css" rel="stylesheet">
-  <link href="/css/cdn.css" rel="stylesheet">
+  <?php include_once '/usr/share/nginx/app/view/css.php' ?>
 </head>
 
 <body>
@@ -18,7 +17,7 @@
         <div class="modal-content">
           <div class="modal-header">
             <h1 class="modal-title fs-5" id="cadastroClienteLabel">
-              Cadastro Cliente
+              Cadastro Fornecedor 
             </h1>
             <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
           </div>
@@ -28,7 +27,7 @@
                 <div class="form-floating mb-3">
                   <input type="search" class="form-control fs" id="nome" name="nome" placeholder="nome">
                   <label for="nome"><i class="fa-solid fa-magnifying-glass"></i>
-                    Digite seu Nome
+                    Digite Nome Fantasia
                   </label>
                 </div>
               </div>
@@ -36,7 +35,7 @@
                 <div class="form-floating mb-3">
                   <input type="search" class="form-control fs" id="cpf" name="cpf" placeholder="cpf">
                   <label for="cpf"><i class="fa-solid fa-magnifying-glass"></i>
-                    Digite seu CPF
+                    Digite seu CNPJ
                   </label>
                 </div>
               </div>
@@ -65,13 +64,13 @@
         </div>
         <div class="col-12">
           <h1><i class="fa-regular fa-user"></i>
-            Clientes Cadastrados
+            Fornecedores Cadastrados
           </h1>
           <div class="col-6 mt-3">
             <div class="form-floating mb-3">
               <input type="search" class="form-control fs" id="pesquisa" name="pesquisa" placeholder="Pesquisar">
               <label for="pesquisa"><i class="fa-solid fa-magnifying-glass"></i>
-                Digite seu Nome
+                Digite o Nome Fantasia
               </label>
             </div>
           </div>
@@ -79,16 +78,16 @@
             <thead>
               <tr>
                 <th><i class="fa-solid fa-fingerprint"></i>Código</th>
-                <th><i class="fa-solid fa-user"></i>Nome Completo</th>
-                <th><i class="fa-solid fa-id-card"></i>CPF</th>
+                <th><i class="fa-solid fa-user"></i>Nome Fantasia</th>
+                <th><i class="fa-solid fa-id-card"></i>CNPJ</th>
                 <th><i class="fa-solid fa-wrench"></i>Ação</th>
               </tr>
             </thead>
             <tbody id="listacliente">
               <tr>
                 <td>Código</td>
-                <td>Nome Completo</td>
-                <td>CPF</td>
+                <td>Nome Fantasia</td>
+                <td>CNPJ</td>
                 <td>
                   <button class="btn btn-primary btn-sm btn-warning"><i
                       class="fa-solid fa-pen"></i>Editar</button>
@@ -102,9 +101,7 @@
       </div>
     </div>
   </form>
-  <script src="/js/bootstrap.js"></script>
-  <script src="/js/cdn.js"></script>
-  <script src="/js/listacliente.js"></script>
+ <?php include_once '/usr/share/nginx/app/view/script.php' ?>
 </body>
 
 </html>
