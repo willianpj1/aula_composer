@@ -4,7 +4,7 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Lista cliente</title>
+  <title>Lista empresa</title>
   <?php include_once '/usr/share/nginx/app/view/css.php' ?>
 </head>
 
